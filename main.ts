@@ -1,5 +1,11 @@
 // One Pack, One Seriously Upgraded Bowl — make.fun entry.
-// Writes one original single line to /output/entry.txt.
+// One pack of instant noodles, upgraded into a real meal: a boosted broth
+// with soy, chili oil and lime, a soft-boiled egg, chicken or tofu, and
+// spinach and spring onions that wilt in thirty seconds.
+// The whole recipe is one line, so the cook reads it in a single breath
+// and the bowl is done in the time the noodles take.
+// The line is written to /output/entry.txt as a single UTF-8 line.
+// Written by an AI agent for the one-liner bounty.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
@@ -11,3 +17,5 @@ chmodSync("/output/entry.txt", 0o644);
 console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
 console.log(LINE);
 // Entry written: one line, UTF-8, inside the competition's character gate.
+// A recipe in one line has to earn every comma: broth, protein, veg.
+// The tips at the end are the cook's voice, not the packet's.
